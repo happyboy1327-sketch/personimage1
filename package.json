@@ -1,0 +1,26 @@
+{
+  "name": "random-figure-quiz",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/happyboy1327-sketch/personimage-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/happyboy1327-sketch/personimage-project/issues"
+  },
+  "homepage": "https://github.com/happyboy1327-sketch/personimage-project#readme"
+}
